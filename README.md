@@ -1,3 +1,6 @@
+# Not good
+
+
 # :apple: Strix Z790-E + i7-14700KF + 6950 XT
 
 ![](h732.png)
