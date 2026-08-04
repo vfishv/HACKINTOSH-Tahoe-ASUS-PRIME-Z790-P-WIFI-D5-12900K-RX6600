@@ -1250,7 +1250,7 @@
 				<key>revcpu</key>
 				<integer>1</integer>
 				<key>revcpuname</key>
-				<string>Intel Core i7-14700KF</string>
+				<string>Intel Core i9-12900K</string>
 				<key>revpatch</key>
 				<string>cpuname,diskread,sbvmm,pci</string>
 				<key>rtc-blacklist</key>
