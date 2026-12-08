@@ -3,8 +3,6 @@
 
 # :apple: ASUS PRIME Z790-P WIFI D5 · i9-12900K · RX 6600 — OpenCore EFI
 
-![](h732.png)
-
 **macOS**: Tahoe (26.1)<br>
 **OpenCore**: 1.0.6 (release 2025-09-11)
 
