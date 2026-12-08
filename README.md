@@ -8,6 +8,10 @@
 
 适用于 **ASUS PRIME Z790-P WIFI D5 + Intel Core i9-12900K + AMD Radeon RX 6600** 平台的 OpenCore 黑苹果引导配置，已针对 **macOS Tahoe (26)** 完成核心适配，同时向下兼容 **macOS Sequoia (15)**。
 
+```
+macOS26.5.2 系统更新到 26.7.3 (25G342)
+```
+
 > **重要提醒**：`EFI/OC/config.plist` 中的三码（`MLB`、`SystemSerialNumber`、`SystemUUID`）及 `ROM` 已脱敏为占位符。**使用前请务必自行生成并填入新的 SMBIOS 三码！**
 
 ---
