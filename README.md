@@ -1,7 +1,7 @@
 # Not good
 
 
-# :apple: Strix Z790-E + i7-14700KF + 6950 XT
+# :apple: ASUS PRIME Z790-P WIFI D5 · i9-12900K · RX 6600 — OpenCore EFI
 
 ![](h732.png)
 
